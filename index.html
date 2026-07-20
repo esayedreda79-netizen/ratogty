@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang='ar' dir='rtl'><meta charset='utf-8'><meta name=viewport content='width=device-width,initial-scale=1'>
+<title>هدية من القلب</title><style>
+body{margin:0;background:linear-gradient(135deg,#12001f,#2d0b45,#000);color:#fff;font-family:Tahoma;overflow-x:hidden}
+.hero{height:100vh;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center}
+h1{font-size:3em}.btn{padding:15px 30px;background:#ff4f8b;color:#fff;border-radius:30px;text-decoration:none}
+.sec{padding:40px}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+img{width:100%;border-radius:20px;box-shadow:0 10px 30px #0008}.card{max-width:800px;margin:auto;background:#ffffff12;padding:25px;border-radius:25px;backdrop-filter:blur(8px)}
+.heart{position:fixed;color:#ff6b9d;animation:f 8s linear infinite}
+@keyframes f{from{transform:translateY(100vh)}to{transform:translateY(-10vh)}}
+</style><body>
+<div class=hero><h1>💖 من قلبي... ليكي</h1><p>كل لحظة زعل بينا وجعتني، وكل اللي نفسي فيه أشوف ابتسامتك من تاني.</p><a href='#m' class=btn>افتحي الرسالة</a></div>
+<div id=m class='sec'><div class=card><h2>رسالة</h2><p>يمكن أخطأت، ويمكن قصّرت، لكن مستحيل يكون قصدي أزعلك. وجودك في حياتي نعمة، وأتمنى تديني فرصة أصلّح كل حاجة. وعد مني إني أكون سبب ضحكتك مش دموعك. 🤍</p>
+<audio controls><source src='song.mp3'></audio><p>أضيفي/أضف ملف الأغنية باسم song.mp3 لتعمل.</p></div></div>
+<div class='sec'><h2 style='text-align:center'>ذكرياتنا 📸</h2><div class=gallery>
+<img src='1000478368.jpg'><img src='1000478366.png'><img src='1000478369.png'><img src='1000478367.jpg'></div></div>
+<script>
+for(let i=0;i<35;i++){let h=document.createElement('div');h.className='heart';h.innerHTML='❤';h.style.left=Math.random()*100+'vw';h.style.fontSize=(12+Math.random()*24)+'px';h.style.animationDelay=Math.random()*8+'s';document.body.appendChild(h);}
+</script></body></html>
